@@ -2,23 +2,27 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Aveline | Women’s wear in bold print</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aveline | Fashion for work, weekends and everything between</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+<div class="top"><div class="wrap"><span>Free shipping on orders over $50</span><span class="tl"><a href="#wishlist">Wishlist <b id="wc">0</b></a><a href="#contact">Help</a></span></div></div>
 <header><div class="wrap bar">
-<a class="logo" href="#home">Aveline</a>
-<nav><a href="#shop" data-r="shop">Shop</a><a class="hide" href="#about" data-r="about">About</a><a class="hide" href="#contact" data-r="contact">Contact</a>
-<button class="cartb" onclick="openCart()" aria-label="Open cart">Cart<b id="cc">0</b></button></nav>
+<a class="logo" href="#home">AVE<i>LINE</i></a>
+<button class="burger" onclick="document.body.classList.toggle('nav')" aria-label="Menu">☰</button>
+<nav id="nav"><a href="#home" data-r="home">Home</a>
+<div class="dd"><a href="#shop" data-r="shop">Shop ▾</a><div class="mega" id="mega"></div></div>
+<a href="#lookbook" data-r="lookbook">Lookbook</a><a href="#about" data-r="about">About</a><a href="#contact" data-r="contact">Contact</a></nav>
+<div class="ic"><button onclick="openSearch()" aria-label="Search">Search</button><button class="cartb" onclick="openCart()" aria-label="Cart">Bag <b id="cc">0</b></button></div>
 </div></header>
 <main id="app"></main>
-<footer><div class="wrap"><span>© 2026 Aveline. Women’s wear in bold print.</span><span class="tag">Demo store: no real orders are taken</span></div>
-<div class="wrap"><span class="credit">Photos from Unsplash and Pexels, free to use under their licences.</span></div></footer>
-<div id="ov" onclick="closeCart()"></div>
+<footer><div class="wrap"><div class="fl"><a href="#about">About</a><a href="#contact">FAQs</a><a href="#lookbook">Lookbook</a><a href="#contact">Contact us</a></div><p>© 2026 Aveline. Demo store: no real orders are taken. Photos from Unsplash.</p></div></footer>
+<div id="ov" onclick="closeAll()"></div>
 <aside id="dr" aria-label="Cart"></aside>
+<div id="sr" role="dialog" aria-label="Search"><div class="wrap"><input id="sq" placeholder="Search for shirts, suits, sneakers" oninput="srch()" aria-label="Search"><button class="x" onclick="closeAll()" aria-label="Close">×</button><div class="grid g4" id="sres"></div></div></div>
 <script src="data.js"></script>
 <script src="app.js"></script>
 </body>
